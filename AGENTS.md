@@ -243,3 +243,24 @@ Include the appropriate instruction in the session prompt:
 - QA test a URL: "Load gstack. Run /qa https://..."
 - Build a feature end-to-end: "Load gstack. Run /autoplan, implement the plan, then run /ship"
 - Plan before building: "Load gstack. Run /office-hours then /autoplan. Save the plan, don't implement."
+
+## Agent skills
+
+Use gstack as the primary workflow for planning, implementation, review, QA, and shipping.
+Use complementary engineering skills when they fit the task and follow the project conventions
+below.
+
+### Issue tracker
+
+Use the owner's existing `pm` board for specs, tasks, and dependencies. See
+[`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md).
+
+### Triage labels
+
+Translate triage roles into the board's existing states and operations. See
+[`docs/agents/triage-labels.md`](docs/agents/triage-labels.md).
+
+### Domain docs
+
+The engine and its bindings share one domain vocabulary. See
+[`docs/agents/domain.md`](docs/agents/domain.md).
