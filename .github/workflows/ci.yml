@@ -132,7 +132,7 @@ jobs:
   # suite alone took longer than the rest of CI. Every shard starts both web
   # servers, so every shard builds everything.
   e2e:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
